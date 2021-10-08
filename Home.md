@@ -1,1 +1,1 @@
-Welcome to the Abstracted-GL wiki!
+AbstractedGL is a simple graphics engine, focusing in wrapping OpenGL in a bit higher level abstraction. It comes with quite handy features such as ECS, managed memory buffers and custom vertex attributes. The engine uses pre-main registration of different systems which are required, allowing the user to attach new system into the project.
